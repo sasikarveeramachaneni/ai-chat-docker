@@ -79,10 +79,10 @@ The application is built with a microservices architecture using Docker Compose:
    
    Backend configuration in `backend/.env.docker`:
    ```env
-   DATABASE_URL=mysql+mysqlconnector://root:password@mysql:3306/chatapp
+   DATABASE_URL=mysql+mysqlconnector://root:password@mysql:3306/databasename
    NEO4J_URI=bolt://neo4j:7687
    NEO4J_USER=neo4j
-   NEO4J_PASSWORD=sai*1304
+   NEO4J_PASSWORD=password
    SECRET_KEY=your-secret-key
    ALGORITHM=HS256
    ```
